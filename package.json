@@ -1,0 +1,12 @@
+{
+  "name": "nano-http-router",
+  "version": "1.0.0",
+  "description": "Zero-dependency Radix-Tree HTTP router, composable middleware pipeline, and node:http server wrapper",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test",
+    "bench": "node bench.js"
+  },
+  "license": "MIT"
+}
